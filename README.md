@@ -20,10 +20,10 @@ Groups SARS-CoV-2 receptor-binding-domain (RBD) DNA sequences into clusters usin
 ## Project Structure
 
 ```
-Source_Code_of_Project.py                   # clustering script
-requirements.txt                            # Python dependencies
-Output of the Code.pdf                      # sample output
-Software_Packages and How to run code.txt   # original setup notes
+cluster_sequences.py    # clustering script
+requirements.txt        # Python dependencies
+Output of the Code.pdf  # sample output
+setup_notes.txt         # original setup notes
 ```
 
 ## Getting Started
@@ -46,7 +46,7 @@ Place `Covid_19_sample.csv` in the project folder (not included in this repo). I
 ### 3. Run
 
 ```bash
-python Source_Code_of_Project.py
+python cluster_sequences.py
 ```
 
 ## Parameters
